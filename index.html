@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Mi tienda</title>
+</head>
+
+<body>
+    <h1>Bienvenidxs al E-commerce de Eddie</h1>
+
+    <h3>¿Qué desea hacer?</h3>
+
+    <div>
+        <button id="botonAgregar">Agregar producto</button>
+        <button id="botonVerCarrito">Ver Carrito</button>
+        <div id="listaCarrito" style="display:none;"></div>
+    </div>
+
+    <div>
+        <form id="contenedorFormulario" style="display:none;">
+            <div>
+                <label>Nombre:</label>
+                <input type="text" id="nombre">
+            </div>
+            <div>
+                <label>Precio</label>
+                <input type="number" id="precio">
+            </div>
+            <div>
+                <label>Cantidad:</label>
+                <input type="number" id="cantidad">
+            </div>
+            <div>
+                <label>Descripción:</label>
+                <input type="text" id="descripción">
+            </div>
+            <button>Agregar prodcuto</button>
+        </form>
+    </div>
+
+    <div id="listaProductos"></div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
